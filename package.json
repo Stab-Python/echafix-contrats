@@ -1,0 +1,12 @@
+{
+  "name": "echafix-contrats",
+  "version": "1.0.0",
+  "description": "Générateur de contrats de location ECHAFIX",
+  "main": "serveur.js",
+  "scripts": {
+    "start": "node serveur.js"
+  },
+  "dependencies": {
+    "docx": "8.5.0"
+  }
+}
